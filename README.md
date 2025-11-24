@@ -1,32 +1,28 @@
-# 📍 Geolocation API – Real-Time Location Finder  
+# 🚀 Mini Landing Page Project  
 **HTML • CSS • JavaScript**  
-Repo: **HTML-CSS-JavaScript-Project-19-Geolocation-API**
+Repo: **HTML-CSS-JavaScript-Project-20-Mini-Landing-Page**
 
-This project taps into the native **Geolocation API** to fetch live coordinates with a single tap.  
-It’s clean, modern, animated — and honestly, this is the type of micro-interaction that makes apps feel premium.
+Welcome to this sleek, modern mini landing page — crafted with pure HTML, CSS & vanilla JavaScript! This project demonstrates clean UI layout, smooth scroll animations, and responsive design. 
 
 ## ✨ Features
-- 🔥 Real-time latitude & longitude  
-- ⚡ Instant UI updates  
-- 🎯 Accuracy meter  
-- 🧭 Smooth animations + Font Awesome icons  
-- 🚀 Pure JavaScript — no external libraries  
+- 🎨 Beautiful and minimalistic design  
+- ⚡ Smooth scroll-triggered fade-in animations  
+- 📱 Fully responsive layout for all devices  
+- 💻 Interactive mobile menu toggle  
+- 🖼️ Dummy images for hero, features, and about sections  
+- 🔗 Easy navigation and smooth user experience  
 
-## 🛠️ How It Works
-Uses the browser-native:
-navigator.geolocation.getCurrentPosition()
-
-
-## 📂 Tech Stack
+## 🛠️ Tech Stack
 - HTML5  
-- Modern CSS  
-- Vanilla JavaScript (ES6)  
-- Font Awesome Icons  
+- CSS3 with modern flexbox and grid  
+- Vanilla JavaScript (ES6+)  
+- Font Awesome icons  
 
 ## 🌐 Connect with Me
-- **Instagram:** @usmanmobeen111  
-- **Facebook:** @usmanmobeen111  
-- **GitHub:** @usmanmobeen111  
+- 📸 Instagram: [@usmanmobeen111](https://instagram.com/usmanmobeen111)  
+- 📘 Facebook: [@usmanmobeen111](https://facebook.com/usmanmobeen111)  
+- 💻 GitHub: [@usmanmobeen111](https://github.com/usmanmobeen111)  
 
 ---
-Made with ❤️ by Usman  
+
+Made with ❤️ by Usman
