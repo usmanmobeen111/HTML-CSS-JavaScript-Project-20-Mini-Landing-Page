@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Smooth Scroll -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Mini<span>Landing</span></div>
+
+        <nav id="navLinks">
+            <a href="#hero">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div id="menuBtn"><i class="fa-solid fa-bars"></i></div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="section hero">
+        <div class="text">
+            <h1 class="fade-up">Crafting Clean, Modern Web Experiences</h1>
+            <p class="fade-up delay-1">
+                A sleek landing page built with pure HTML, CSS & JavaScript — featuring animations, scroll effects, and responsive design.
+            </p>
+            <a href="#features" class="cta fade-up delay-2">
+                Explore Features <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="hero-img fade-up delay-3">
+            <img src="https://images.unsplash.com/photo-1551033406-611cf9a28f67?auto=format&fit=crop&w=800&q=80" alt="Coding Laptop" />
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section features">
+        <h2 class="fade-up">What’s Inside</h2>
+        
+        <div class="feature-grid">
+
+            <div class="feature-card fade-up">
+                <i class="fa-solid fa-wand-magic-sparkles feature-flat"></i>
+                <h3>Smooth Animations</h3>
+                <p>Scroll-triggered animations powered by Intersection Observer.</p>
+            </div>
+
+            <div class="feature-card fade-up delay-1">
+                <i class="fa-solid fa-layer-group feature-flat"></i>
+                <h3>Clean Sections</h3>
+                <p>Minimal UI blocks built for clarity and consistency.</p>
+            </div>
+
+            <div class="feature-card fade-up delay-2">
+                <i class="fa-solid fa-mobile-screen-button feature-flat"></i>
+                <h3>Fully Responsive</h3>
+                <p>Perfect experience on mobile, tablet, and desktop.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="about-content fade-up">
+            <h2>About This Project</h2>
+            <p>
+                This mini landing page teaches foundational UI layout, smooth scrolling, navbar interactions, and intersection animations — all with vanilla JavaScript.
+            </p>
+            <img class="about-img" src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=700&q=80" alt="About Section Image" />
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <h2 class="fade-up">Let’s Connect</h2>
+
+        <p class="fade-up">Have an idea? Let’s bring it to life.</p>
+
+        <a href="#" class="cta fade-up delay-1">
+            Contact Me <i class="fa-solid fa-paper-plane"></i>
+        </a>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ by Usman</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
